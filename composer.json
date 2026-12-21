@@ -1,1 +1,21 @@
-{"name":"poyeshsoftware/fen-rows","description":"Expand the placement field of a chess FEN into eight printable ranks","license":"MIT","require":{"php":">=8.0"},"autoload":{"files":["rows.php"]},"scripts":{"test":"php test.php"}}
+{
+    "name": "poyeshsoftware/fen-rows",
+    "description": "Render chess positions as plain text from either side, look up pieces by square and expand FEN ranks in PHP 8.",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "files": [
+            "rows.php"
+        ]
+    },
+    "scripts": {
+        "test": "php test.php"
+    },
+    "keywords": [
+        "chess",
+        "fen",
+        "diagram"
+    ]
+}
